@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Inventario - BiblioCECAR</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+    <script src="../js/utilidades.js"></script>
+    <script src="../js/inventario.js"></script>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="navbar-logo">
+            <span>BiblioCECAR</span>
+        </div>
+        <div class="navbar-links">
+            <a href="inicio.html">Inicio</a>
+            <a href="libros.html">Libros</a>
+            <a href="clientes.html">Clientes</a>
+            <a href="ingresos.html">Ingresos</a>
+            <a href="inventario.html" class="activo">Inventario</a>
+            <a href="ventas.html">Ventas</a>
+            <a href="lotes.html">Lotes</a>
+        </div>
+        <div class="navbar-perfil">👤</div>
+    </div>
+
+    <div class="contenedor">
+
+        <div class="pagina-header">
+            <h2>Gestión de Inventario</h2>
+            <button class="btn-verde" onclick="abrirModalNuevo()">Nuevos Ingresos</button>
+        </div>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Libro</th>
+                <th>Lote</th>
+                <th>Unidades</th>
+                <th>Valor Compra</th>
+                <th>Valor Venta</th>
+                <th>Fecha</th>
+                <th></th>
+            </tr>
+            <tbody id="tbodyInventario">
+            </tbody>
+        </table>
+
+    </div>
+
+    <!-- Modal Nuevo Ingreso -->
+    <div id="modalNuevo" class="modal-fondo">
+        <div class="modal-caja">
+            <h3>Nuevo Ingreso</h3>
+            <div class="form-grupo" style="margin-bottom:12px;">
+                <input type="text" placeholder="🔍 Buscar Libro" class="input-buscar" style="border-radius:20px; width:100%;">
+            </div>
+            <div class="form-grupo" style="margin-bottom:12px;">
+                <label>Unidades:</label>
+                <input type="number" id="modalUnidades">
+            </div>
+            <div class="form-grupo" style="margin-bottom:12px;">
+                <label>Lote:</label>
+                <input type="text" id="modalLote">
+            </div>
+            <div class="form-grupo" style="margin-bottom:12px;">
+                <label>Valor Compra:</label>
+                <input type="number" id="modalValorCompra">
+            </div>
+            <div class="form-grupo" style="margin-bottom:12px;">
+                <label>Valor Venta al Público:</label>
+                <input type="number" id="modalValorVenta">
+            </div>
+            <div class="modal-botones">
+                <button class="btn-gris" onclick="cerrarModalNuevo()">Cancelar</button>
+                <button class="btn-verde">Guardar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Detalles -->
+    <div id="modalDetalles" class="modal-fondo">
+        <div class="modal-caja">
+            <h3>Detalles</h3>
+            <p><strong>ID:</strong> <span id="detId"></span></p>
+            <br>
+            <p><strong>Libro:</strong> <span id="detLibro"></span></p>
+            <br>
+            <p><strong>Lote:</strong> <span id="detLote"></span></p>
+            <br>
+            <p><strong>Unidades:</strong> <span id="detUnidades"></span></p>
+            <br>
+            <p><strong>Valor Compra:</strong> <span id="detValorCompra"></span></p>
+            <br>
+            <p><strong>Valor Venta:</strong> <span id="detValorVenta"></span></p>
+            <br>
+            <p><strong>Fecha:</strong> <span id="detFecha"></span></p>
+            <div class="modal-botones">
+                <button class="btn-gris" onclick="cerrarModalDetalles()">Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <span>Copyright &copy; 2024 <strong>Website</strong>. All rights reserved.</span>
+        <span>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </span>
+    </footer>
+
+    <script>
+        // Funciones para abrir y cerrar modales
+        function abrirModalNuevo() {
+            document.getElementById('modalNuevo').style.display = 'block';
+        }
+
+        function cerrarModalNuevo() {
+            document.getElementById('modalNuevo').style.display = 'none';
+        }
+
+        function abrirModalDetalles(id, libro, lote, unidades, valorCompra, valorVenta, fecha) {
+            document.getElementById('detId').innerHTML = id;
+            document.getElementById('detLibro').innerHTML = libro;
+            document.getElementById('detLote').innerHTML = lote;
+            document.getElementById('detUnidades').innerHTML = unidades;
+            document.getElementById('detValorCompra').innerHTML = valorCompra;
+            document.getElementById('detValorVenta').innerHTML = valorVenta;
+            document.getElementById('detFecha').innerHTML = fecha;
+            document.getElementById('modalDetalles').style.display = 'block';
+        }
+
+        function cerrarModalDetalles() {
+            document.getElementById('modalDetalles').style.display = 'none';
+        }
+    </script>
+
+</body>
+</html>

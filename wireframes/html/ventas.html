@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Ventas - BiblioCECAR</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+    <script src="../js/utilidades.js"></script>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="navbar-logo">
+            <span>BiblioCECAR</span>
+        </div>
+        <div class="navbar-links">
+            <a href="inicio.html">Inicio</a>
+            <a href="libros.html">Libros</a>
+            <a href="clientes.html">Clientes</a>
+            <a href="ingresos.html">Ingresos</a>
+            <a href="inventario.html">Inventario</a>
+            <a href="ventas.html" class="activo">Ventas</a>
+            <a href="lotes.html">Lotes</a>
+        </div>
+        <div class="navbar-perfil">👤</div>
+    </div>
+
+    <div class="contenedor">
+
+        <div class="pagina-header">
+            <h2>Gestion de Ventas</h2>
+            <button class="btn-verde">Nueva Venta</button>
+        </div>
+
+        <div class="cards-resumen">
+            <div class="card-resumen">Ventas del Día:</div>
+            <div class="card-resumen">Libros Vendidos:</div>
+            <div class="card-resumen">Clientes - Compras:</div>
+        </div>
+
+        <div class="buscadores">
+            <input type="text" id="buscadorCliente" placeholder="🔍 Buscar Cliente" class="input-buscar" style="max-width:180px;">
+            <input type="text" id="buscadorLibro" placeholder="🔍 Buscar Libro" class="input-buscar" style="max-width:180px;">
+            <span style="font-size:0.85rem; align-self:center;">Fecha de Inicio:</span>
+            <select class="select-filtro"><option>Año</option></select>
+            <select class="select-filtro"><option>Mes</option></select>
+            <select class="select-filtro"><option>Día</option></select>
+            <span style="font-size:0.85rem; align-self:center;">Fecha Final:</span>
+            <select class="select-filtro"><option>Año</option></select>
+            <select class="select-filtro"><option>Mes</option></select>
+            <select class="select-filtro"><option>Día</option></select>
+        </div>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Cliente</th>
+                <th>Fecha</th>
+                <th>Comprobante</th>
+                <th></th>
+            </tr>
+            <tbody id="tbodyVentas">
+            </tbody>
+        </table>
+
+    </div>
+
+    <footer>
+        <span>Copyright &copy; 2024 <strong>Website</strong>. All rights reserved.</span>
+        <span>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </span>
+    </footer>
+
+</body>
+</html>

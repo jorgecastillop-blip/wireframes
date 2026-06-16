@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Libros - BiblioCECAR</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+    <script src="../js/utilidades.js"></script>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="navbar-logo">
+            <span>BiblioCECAR</span>
+        </div>
+        <div class="navbar-links">
+            <a href="inicio.html">Inicio</a>
+            <a href="libros.html" class="activo">Libros</a>
+            <a href="clientes.html">Clientes</a>
+            <a href="ingresos.html">Ingresos</a>
+            <a href="inventario.html">Inventario</a>
+            <a href="ventas.html">Ventas</a>
+            <a href="lotes.html">Lotes</a>
+        </div>
+        <div class="navbar-perfil">👤</div>
+    </div>
+
+    <div class="contenedor">
+
+        <div class="buscadores">
+            <input type="text" id="buscadorLibro" placeholder="🔍 Buscar Libros" class="input-buscar">
+            <select id="filtroNivel" class="select-filtro">
+                <option value="">Nivel</option>
+                <option value="basico">Básico</option>
+                <option value="intermedio">Intermedio</option>
+                <option value="avanzado">Avanzado</option>
+            </select>
+            <select id="filtroTipo" class="select-filtro">
+                <option value="">Tipo</option>
+                <option value="novela">Novela</option>
+                <option value="cientifico">Científico</option>
+                <option value="tecnico">Técnico</option>
+            </select>
+        </div>
+
+        <div class="form-caja">
+            <div class="form-fila">
+                <div class="form-grupo" style="flex: 2">
+                    <label>Nombre:</label>
+                    <input type="text" id="nombre" placeholder="">
+                </div>
+            </div>
+            <div class="form-fila">
+                <div class="form-grupo">
+                    <label>Nivel:</label>
+                    <input type="text" id="nivel" placeholder="">
+                </div>
+                <div class="form-grupo">
+                    <label>Tipo:</label>
+                    <select id="tipo">
+                        <option value="">Select</option>
+                        <option value="novela">Novela</option>
+                        <option value="cientifico">Científico</option>
+                        <option value="tecnico">Técnico</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-fila">
+                <div class="form-grupo">
+                    <label>Edición:</label>
+                    <input type="text" id="edicion" placeholder="">
+                </div>
+                <div class="form-grupo">
+                    <label>Lote:</label>
+                    <select id="lote">
+                        <option value="">Select</option>
+                        <option value="lote1">Lote 1</option>
+                        <option value="lote2">Lote 2</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-fila">
+                <div class="form-grupo">
+                    <label>Unidades:</label>
+                    <input type="number" id="unidades" placeholder="">
+                </div>
+                <div class="form-grupo">
+                    <label>Valor de Compra:</label>
+                    <input type="number" id="valorCompra" placeholder="">
+                </div>
+            </div>
+            <div class="form-fila">
+                <div class="form-grupo">
+                    <label>Valor Venta:</label>
+                    <input type="number" id="valorVenta" placeholder="">
+                </div>
+                <div class="form-grupo"></div>
+            </div>
+            <div class="form-botones">
+                <button class="btn-gris">Registrar</button>
+                <button class="btn-verde">Actualizar</button>
+                <button class="btn-gris">Registrar</button>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <span>Copyright &copy; 2024 <strong>Website</strong>. All rights reserved.</span>
+        <span>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </span>
+    </footer>
+
+</body>
+</html>

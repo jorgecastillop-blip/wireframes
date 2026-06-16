@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Clientes - BiblioCECAR</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+    <script src="../js/utilidades.js"></script>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="navbar-logo">
+            <span>BiblioCECAR</span>
+        </div>
+        <div class="navbar-links">
+            <a href="inicio.html">Inicio</a>
+            <a href="libros.html">Libros</a>
+            <a href="clientes.html" class="activo">Clientes</a>
+            <a href="ingresos.html">Ingresos</a>
+            <a href="inventario.html">Inventario</a>
+            <a href="ventas.html">Ventas</a>
+            <a href="lotes.html">Lotes</a>
+        </div>
+        <div class="navbar-perfil">👤</div>
+    </div>
+
+    <div class="contenedor">
+
+        <div class="pagina-header">
+            <h2>Clientes</h2>
+            <div style="display:flex; gap:10px;">
+                <button class="btn-gris">Actualizar Cliente</button>
+                <button class="btn-verde">Nuevo Cliente +</button>
+            </div>
+        </div>
+
+        <div class="buscadores">
+            <input type="text" id="buscadorNombre" placeholder="🔍 Buscar Clientes por Nombres" class="input-buscar">
+            <input type="text" id="buscadorId" placeholder="🔍 Buscar Clientes ID" class="input-buscar">
+        </div>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Email</th>
+                <th>Fecha Nacimiento</th>
+                <th>Telefono</th>
+            </tr>
+            <tbody id="tbodyClientes">
+            </tbody>
+        </table>
+
+    </div>
+
+    <footer>
+        <span>Copyright &copy; 2024 <strong>Website</strong>. All rights reserved.</span>
+        <span>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </span>
+    </footer>
+
+</body>
+</html>
